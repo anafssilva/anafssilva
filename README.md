@@ -2,23 +2,31 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=anafssilva&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&size_weight=0.5&count_weight=0.5&hide=html" height="180em" alt="languages graph" />
 </div>
 
-<br>
-
+#### Linguagens
 <div>
-  <img align="center" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
-  <img align="center" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" />
-  <img align="center" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
-  <img align="center" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" />
+  <img height="36" src="https://img.shields.io/badge/Python-282A36?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+  <img height="36" src="https://img.shields.io/badge/Java-282A36?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img height="36" src="https://img.shields.io/badge/PHP-282A36?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
+  <img height="36" src="https://img.shields.io/badge/JavaScript-282A36?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img height="36" src="https://img.shields.io/badge/HTML5-282A36?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img height="36" src="https://img.shields.io/badge/CSS3-282A36?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
 </div>
 
-<br>
-
+#### Bibliotecas & Frameworks
 <div>
-  <img align="center" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" alt="JavaScript" />
-  <img align="center" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" />
-  <img align="center" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" alt="HTML5" />
-  <img align="center" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" alt="CSS3" />
-  <img align="center" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" alt="Trello" />
+  <img height="36" src="https://img.shields.io/badge/Pandas-282A36?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas" />
+  <img height="36" src="https://img.shields.io/badge/Flet-282A36?style=for-the-badge&logo=flutter&logoColor=E4327E" alt="Flet" />
+  <img height="36" src="https://img.shields.io/badge/Django-282A36?style=for-the-badge&logo=django&logoColor=44B78B" alt="Django" />
+  <img height="36" src="https://img.shields.io/badge/Bootstrap-282A36?style=for-the-badge&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
 </div>
 
+#### Banco de Dados
+<div>
+  <img height="36" src="https://img.shields.io/badge/MySQL-282A36?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+</div>
 
+#### Ferramentas
+<div>
+  <img height="36" src="https://img.shields.io/badge/Trello-282A36?style=for-the-badge&logo=trello&logoColor=0079BF" alt="Trello" />
+  <img height="36" src="https://img.shields.io/badge/Jira-282A36?style=for-the-badge&logo=jira&logoColor=0052CC" alt="Jira" />
+</div>
